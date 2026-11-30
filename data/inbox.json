@@ -1061,6 +1061,16 @@
       "topics": [],
       "stars": 14,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/assets/banner.svg\" alt=\"Varagh Book Reader Banner\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <b>🇬🇧 English</b> &nbsp;|&nbsp; <a href=\"README.fa.md\">🇮🇷 راهنمای فارسی (Persian README)</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/alipyth/CLI_to_API\"><img src=\"https://img.shields.io/badge/Powered%20by-CLI__to__API-0E7490?style=flat-square\" alt=\"CLI_to_API\"></a>\n  <img src=\"https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white\" alt=\"Python 3.10+\">\n  <img src=\"https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white\" alt=\"FastAPI\">\n  <img src=\"https://img.shields.io/badge/Math-KaTeX%20%2B%20Live%20Plots-E3A92B?style=flat-square\" alt=\"KaTeX\">\n  <img src=\"https://img.shields.io/badge/Memory-FSRS%20%2B%20Obsidian-6A4BA6?style=flat-square\" alt=\"FSRS\">\n</p>\n\n# Varagh Book Reader (ورق)\n\n**Varagh** is a local-first, AI-powered **bilingual deep-learning book reader** "
+    },
+    {
+      "id": 1476288953,
+      "repo": "aishervin/Oh-My-Harness",
+      "url": "https://github.com/aishervin/Oh-My-Harness",
+      "description": "Exclusive SHΞN™ Strategies to welding DeepSeek free chatbot to opencode terminal and finally get tools calling better than default OC Agents !",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "readme_snippet": "<div align=\"center\">\n  <img src=\"docs/assets/Picsart_26-08-12_03-35-27-014.png\" alt=\"SHΞN emblem\" width=\"92\" />\n  <br />\n  <img src=\"docs/assets/neon-header.svg\" alt=\"Oh-My-Harness — SHΞN DeepSeek Web Bridge\" width=\"100%\" />\n</div>\n\n<p dir=\"rtl\" align=\"center\"><strong>اتصال رایگان و نامحدود دیپسیک وب به اپن کد؛ با تولکالینگ تمیز، اسکیل دائمی و بدون نیاز به کلید API.</strong></p>\n\n<p dir=\"ltr\" align=\"center\">\n  <a href=\"https://github.com/aishervin/Oh-My-Harness\" title=\"Repository\"><img src=\"https://cdn.simpleicons.org/github/8b949e\" alt=\"GitHub\" width=\"34\" /></a>\n  &nbsp;&nbsp;\n  <a href=\"https://github.com/aishervin/Oh-My-Harness/blob/main/install.sh\" title=\"Install script\"><img src=\"https://cdn.simpleicons.org/gnubash/89e051\" alt=\"Install\" width=\"34\" /></a>\n  &nbsp;&nbsp;\n  <a href=\"https://t.me/shervini\" title=\"Telegram\"><img src=\"https://cdn.simpleicons.org/telegram/26a5e4\" alt=\"Telegram\" width=\"34\" /></a>\n  &nbsp;&nbsp;\n  <a href=\"https://x.com/shervinonx\" title=\"X\"><img src=\"http"
     }
   ]
 }
