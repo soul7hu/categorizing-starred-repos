@@ -1071,6 +1071,29 @@
       "topics": [],
       "stars": 2,
       "readme_snippet": "<div align=\"center\">\n  <img src=\"docs/assets/Picsart_26-08-12_03-35-27-014.png\" alt=\"SHΞN emblem\" width=\"92\" />\n  <br />\n  <img src=\"docs/assets/neon-header.svg\" alt=\"Oh-My-Harness — SHΞN DeepSeek Web Bridge\" width=\"100%\" />\n</div>\n\n<p dir=\"rtl\" align=\"center\"><strong>اتصال رایگان و نامحدود دیپسیک وب به اپن کد؛ با تولکالینگ تمیز، اسکیل دائمی و بدون نیاز به کلید API.</strong></p>\n\n<p dir=\"ltr\" align=\"center\">\n  <a href=\"https://github.com/aishervin/Oh-My-Harness\" title=\"Repository\"><img src=\"https://cdn.simpleicons.org/github/8b949e\" alt=\"GitHub\" width=\"34\" /></a>\n  &nbsp;&nbsp;\n  <a href=\"https://github.com/aishervin/Oh-My-Harness/blob/main/install.sh\" title=\"Install script\"><img src=\"https://cdn.simpleicons.org/gnubash/89e051\" alt=\"Install\" width=\"34\" /></a>\n  &nbsp;&nbsp;\n  <a href=\"https://t.me/shervini\" title=\"Telegram\"><img src=\"https://cdn.simpleicons.org/telegram/26a5e4\" alt=\"Telegram\" width=\"34\" /></a>\n  &nbsp;&nbsp;\n  <a href=\"https://x.com/shervinonx\" title=\"X\"><img src=\"http"
+    },
+    {
+      "id": 1467884849,
+      "repo": "CyberRhythm/ZentraDeck",
+      "url": "https://github.com/CyberRhythm/ZentraDeck",
+      "description": "Lightweight, agentless Linux server command center for Windows, macOS & Linux — Go + Wails + React (~15MB RAM).",
+      "language": "TypeScript",
+      "topics": [
+        "desktop-app",
+        "devops",
+        "docker",
+        "golang",
+        "linux",
+        "react",
+        "self-hosted",
+        "server-monitoring",
+        "ssh",
+        "sysadmin",
+        "systemd",
+        "wails"
+      ],
+      "stars": 36,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"build/appicon.png\" width=\"108\" alt=\"ZentraDeck Icon\" />\n\n# ZentraDeck\n\n**Ultra-light, zero-telemetry Linux server command center over plain SSH — Post-Quantum Hybrid SSH (`ML-KEM-768`) with Anti-Downgrade Enforcement, Offline 3-Factor `ML-KEM-1024` `.zdvault` Encrypted Backup & Transfer, Complete Docker Command Center & 1-Click App Store, Compose YAML Editor, Standalone Domains / Nginx Proxy & SSL Manager, 4 Live-Switchable UI Architectures, 10 Live SSH Terminal Themes, Multi-Server Broadcast & Snippets Vault, Security & SSL Audit, Visual Cron & Timers, Forensic History Reports, Interactive PTY Terminal, and Atomic SFTP Editor in a <15 MB Go core.**\n\n[![Latest Release](https://img.shields.io/github/v/release/CyberRhythm/ZentraDeck?style=for-the-badge&color=06B6D4&label=Download)](https://github.com/CyberRhythm/ZentraDeck/releases)\n[![Post-Quantum](https://img.shields.io/badge/Post--Quantum-ML--KEM--768_%2F_1024-8B5CF6?style=for-the-badge)](https://csrc.n"
     }
   ]
 }
