@@ -1094,6 +1094,37 @@
       ],
       "stars": 36,
       "readme_snippet": "<div align=\"center\">\n\n<img src=\"build/appicon.png\" width=\"108\" alt=\"ZentraDeck Icon\" />\n\n# ZentraDeck\n\n**Ultra-light, zero-telemetry Linux server command center over plain SSH — Post-Quantum Hybrid SSH (`ML-KEM-768`) with Anti-Downgrade Enforcement, Offline 3-Factor `ML-KEM-1024` `.zdvault` Encrypted Backup & Transfer, Complete Docker Command Center & 1-Click App Store, Compose YAML Editor, Standalone Domains / Nginx Proxy & SSL Manager, 4 Live-Switchable UI Architectures, 10 Live SSH Terminal Themes, Multi-Server Broadcast & Snippets Vault, Security & SSL Audit, Visual Cron & Timers, Forensic History Reports, Interactive PTY Terminal, and Atomic SFTP Editor in a <15 MB Go core.**\n\n[![Latest Release](https://img.shields.io/github/v/release/CyberRhythm/ZentraDeck?style=for-the-badge&color=06B6D4&label=Download)](https://github.com/CyberRhythm/ZentraDeck/releases)\n[![Post-Quantum](https://img.shields.io/badge/Post--Quantum-ML--KEM--768_%2F_1024-8B5CF6?style=for-the-badge)](https://csrc.n"
+    },
+    {
+      "id": 1441873455,
+      "repo": "Kaos599/Maglev",
+      "url": "https://github.com/Kaos599/Maglev",
+      "description": "Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud",
+      "language": "TypeScript",
+      "topics": [
+        "1dm-alternative",
+        "adblock",
+        "android",
+        "bittorrent",
+        "bittorrent-client",
+        "download-manager",
+        "idm-alternative",
+        "instagram-reels-downloader",
+        "magnet",
+        "obtainium",
+        "seal-alternative",
+        "subtitle-downloader",
+        "subtitles",
+        "torrent",
+        "torrent-client",
+        "torrent-downloader",
+        "torrent-search",
+        "twitter-video-downloader",
+        "video-downloader",
+        "youtube-downloader"
+      ],
+      "stars": 778,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"assets/brand/readme-header.svg\" alt=\"Maglev, an open-source Android app that downloads videos, files and torrents\" width=\"100%\">\n\n<p>\n  <a href=\"#download\"><strong>Download</strong></a> &middot;\n  <a href=\"#screenshots\"><strong>Screenshots</strong></a> &middot;\n  <a href=\"#features\"><strong>Features</strong></a> &middot;\n  <a href=\"#video-sites\"><strong>Video sites</strong></a> &middot;\n  <a href=\"#comparison\"><strong>Compare</strong></a> &middot;\n  <a href=\"#sponsor\"><strong>Sponsor</strong></a> &middot;\n  <a href=\"#faq\"><strong>FAQ</strong></a> &middot;\n  <a href=\"#building-from-source\"><strong>Build</strong></a>\n</p>\n\n<h3>Download YouTube, Instagram, and X videos, web files, magnets, and torrents on Android. Free, open source, no ads.</h3>\n\n<p>\n  <a href=\"https://github.com/Kaos599/Maglev/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://img.shields.io/github/actions/workflow/status/Kaos599/Maglev/ci.yml?style=flat-square&label=CI&labelColor=05070A"
     }
   ]
 }
