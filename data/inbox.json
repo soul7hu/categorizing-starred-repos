@@ -1125,6 +1125,66 @@
       ],
       "stars": 778,
       "readme_snippet": "<div align=\"center\">\n\n<img src=\"assets/brand/readme-header.svg\" alt=\"Maglev, an open-source Android app that downloads videos, files and torrents\" width=\"100%\">\n\n<p>\n  <a href=\"#download\"><strong>Download</strong></a> &middot;\n  <a href=\"#screenshots\"><strong>Screenshots</strong></a> &middot;\n  <a href=\"#features\"><strong>Features</strong></a> &middot;\n  <a href=\"#video-sites\"><strong>Video sites</strong></a> &middot;\n  <a href=\"#comparison\"><strong>Compare</strong></a> &middot;\n  <a href=\"#sponsor\"><strong>Sponsor</strong></a> &middot;\n  <a href=\"#faq\"><strong>FAQ</strong></a> &middot;\n  <a href=\"#building-from-source\"><strong>Build</strong></a>\n</p>\n\n<h3>Download YouTube, Instagram, and X videos, web files, magnets, and torrents on Android. Free, open source, no ads.</h3>\n\n<p>\n  <a href=\"https://github.com/Kaos599/Maglev/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://img.shields.io/github/actions/workflow/status/Kaos599/Maglev/ci.yml?style=flat-square&label=CI&labelColor=05070A"
+    },
+    {
+      "id": 1411142247,
+      "repo": "sadult/arcivo",
+      "url": "https://github.com/sadult/arcivo",
+      "description": "Fast, private, local-first manager for your Telegram Saved Messages.",
+      "language": "Python",
+      "topics": [],
+      "stars": 45,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/images/cover.png\" alt=\"Arcivo – Your Saved Messages, organised.\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sadult/arcivo/actions/workflows/ci.yml\"><img alt=\"CI\" src=\"https://github.com/sadult/arcivo/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"https://github.com/sadult/arcivo/releases\"><img alt=\"Release\" src=\"https://img.shields.io/github/v/release/sadult/arcivo?color=7C83FD\"></a>\n  <img alt=\"Platform\" src=\"https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-5B5FEF\">\n  <img alt=\"Python\" src=\"https://img.shields.io/badge/python-3.14%2B-36C2B4\">\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/license-MIT-0B0D12\"></a>\n</p>\n\n**Arcivo** is a fast, private, local-first desktop app for **managing your Telegram Saved Messages** on Windows.\nIt indexes everything you've saved – files, music, voice notes, videos, links and notes – so you can search it\ninstantly, see where your storage goe"
+    },
+    {
+      "id": 1191410002,
+      "repo": "sartoopjj/thefeed",
+      "url": "https://github.com/sartoopjj/thefeed",
+      "description": "DNS-based feed reader and messenger for networks where only DNS gets through. Read Telegram channels and public X accounts, send end-to-end-encrypted messages to other users, and even log in to your own Telegram account, with the thefeed server acting as the proxy. All over plain DNS.",
+      "language": "Go",
+      "topics": [
+        "dns",
+        "e2e-chat",
+        "iran",
+        "messager",
+        "network",
+        "telegram",
+        "thefeed",
+        "twitter"
+      ],
+      "stars": 1760,
+      "readme_snippet": "# thefeed\n\nDNS-based **feed reader and messenger** for networks where only DNS gets through. Read Telegram channels and public X accounts, send end-to-end-encrypted messages to other users, and even log in to your own Telegram account, with the thefeed server acting as the proxy. All over plain DNS.\n\nBuilt during Iran's 2026 internet shutdown — [read the story behind the project →](https://sartoopjj.github.io/thefeed/project-brief.html)\n\n[English](README.md) · [فارسی](README-FA.md) · [简体中文](README-ZH.md) · [Русский](README-RU.md)\n\n[![Google Play](https://img.shields.io/badge/Google%20Play-Install-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.thefeed.android)\n[![TestFlight](https://img.shields.io/badge/iOS-TestFlight%20beta-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/J6bfxDdZ)\n[![Latest release](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-Latest%20rel"
+    },
+    {
+      "id": 1391572817,
+      "repo": "mohsen-1984/kelk",
+      "url": "https://github.com/mohsen-1984/kelk",
+      "description": "Markdown (GFM) ⇆ Word (DOCX), PDF and HTML; Markdown → PowerPoint (PPTX, editable SmartArt) and DOC; CSV and Markdown tables ⇆ Excel (XLSX). PDF to Markdown with tables and Persian OCR. Right-to-left first (Persian, Arabic, Hebrew, Urdu), LaTeX as editable Word equations — fully client-side, offline, no upload.",
+      "language": "JavaScript",
+      "topics": [
+        "bidi",
+        "client-side",
+        "converter",
+        "csv-to-markdown",
+        "docx-to-markdown",
+        "excel-to-markdown",
+        "gfm",
+        "html-to-markdown",
+        "latex-formulas",
+        "markdown-to-csv",
+        "markdown-to-docx",
+        "markdown-to-excel",
+        "markdown-to-hmtl",
+        "markdown-to-pdf",
+        "markdown-to-pptx",
+        "ocr",
+        "offline-first",
+        "pdf-to-markdown",
+        "persian",
+        "rtl"
+      ],
+      "stars": 46,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"assets/logo.svg\" width=\"88\" height=\"88\" alt=\"Kelk's logo: a reed-pen nib\">\n\n<h1>Kelk · کِلک</h1>\n\n<p><strong>Markdown ⇆ Word · PDF · HTML · Excel/CSV, and Markdown → PowerPoint</strong><br>\nRight-to-left first, entirely in your browser: no server, no upload, no account, no installation.</p>\n\n<p>\n<a href=\"https://github.com/mohsen-1984/kelk/releases/latest\"><img src=\"https://img.shields.io/github/v/release/mohsen-1984/kelk?color=1F6F5C&amp;label=release\" alt=\"Latest release\"></a>\n<a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-1F6F5C\" alt=\"License: MIT\"></a>\n<a href=\"https://github.com/mohsen-1984/kelk/actions/workflows/builders.yml\"><img src=\"https://github.com/mohsen-1984/kelk/actions/workflows/builders.yml/badge.svg?branch=main\" alt=\"Builders check\"></a>\n<img src=\"https://img.shields.io/badge/runs-offline-C07030\" alt=\"Runs offline\">\n</p>\n\n<p>\n<a href=\"https://mohsen-1984.github.io/kelk/\"><strong>▶ Open Kelk</strong></a> &nbsp;·&nbs"
     }
   ]
 }
