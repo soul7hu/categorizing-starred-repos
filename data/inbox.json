@@ -1185,6 +1185,26 @@
       ],
       "stars": 46,
       "readme_snippet": "<div align=\"center\">\n\n<img src=\"assets/logo.svg\" width=\"88\" height=\"88\" alt=\"Kelk's logo: a reed-pen nib\">\n\n<h1>Kelk · کِلک</h1>\n\n<p><strong>Markdown ⇆ Word · PDF · HTML · Excel/CSV, and Markdown → PowerPoint</strong><br>\nRight-to-left first, entirely in your browser: no server, no upload, no account, no installation.</p>\n\n<p>\n<a href=\"https://github.com/mohsen-1984/kelk/releases/latest\"><img src=\"https://img.shields.io/github/v/release/mohsen-1984/kelk?color=1F6F5C&amp;label=release\" alt=\"Latest release\"></a>\n<a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-1F6F5C\" alt=\"License: MIT\"></a>\n<a href=\"https://github.com/mohsen-1984/kelk/actions/workflows/builders.yml\"><img src=\"https://github.com/mohsen-1984/kelk/actions/workflows/builders.yml/badge.svg?branch=main\" alt=\"Builders check\"></a>\n<img src=\"https://img.shields.io/badge/runs-offline-C07030\" alt=\"Runs offline\">\n</p>\n\n<p>\n<a href=\"https://mohsen-1984.github.io/kelk/\"><strong>▶ Open Kelk</strong></a> &nbsp;·&nbs"
+    },
+    {
+      "id": 1443230456,
+      "repo": "clooudfn/FluidWin",
+      "url": "https://github.com/clooudfn/FluidWin",
+      "description": "Windows Reimagined",
+      "language": "C++",
+      "topics": [],
+      "stars": 309,
+      "readme_snippet": "[![Listed on RemadeByAI](https://remadebyai.com/assets/badge/listed-dark.svg)](https://remadebyai.com/apps/fluidwin/)\n\n<details>\n<summary>Choose language</summary>\n\n**English** · [Italiano](docs/README.it.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [Português (Brasil)](docs/README.pt-BR.md) · [العربية](docs/README.ar.md) · [Türkçe](docs/README.tr.md)\n\n</details>\n\n# FluidWin\n\n## FluidWin 2.0.0: the official launch\n\n**1.6.x is the last 1.x release series. Fixes and maintenance updates will still come out, but there won’t be a 1.7, 1.8, or 1.9.** Instead of shipping a new minor version every week, I’m bringing the features, broader support, and performance improvements planned for those releases together in **FluidWin 2.0.0**, which I’m aiming to release in the next few weeks.\n\n**This is the most important release in FluidWin’s history.** It’s the official launch of the product I’ve been building toward: a complete Windows desktop ex"
+    },
+    {
+      "id": 1495322985,
+      "repo": "QW-AI-Code/Arshima",
+      "url": "https://github.com/QW-AI-Code/Arshima",
+      "description": "",
+      "language": "C#",
+      "topics": [],
+      "stars": 4,
+      "readme_snippet": "<p align=\"center\"><a href=\"README.md\">English</a> · <a href=\"README.fa.md\">فارسی</a></p>\n\n<p align=\"center\">\n  <img src=\"docs/images/logo.png\" width=\"160\" alt=\"Arshima logo\" />\n</p>\n<h1 align=\"center\">Arshima</h1>\n<p align=\"center\"><b>Turn a messy folder of movies and TV series into a beautiful, organized library with real poster folder icons.</b></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/QW-AI-Code/Arshima/releases/latest\"><img src=\"https://img.shields.io/github/v/release/QW-AI-Code/Arshima?label=release&color=4F8CFF\" alt=\"Release\" /></a>\n  <a href=\"https://github.com/QW-AI-Code/Arshima/releases\"><img src=\"https://img.shields.io/github/downloads/QW-AI-Code/Arshima/total?color=F5C451\" alt=\"Downloads\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-22C55E\" alt=\"MIT license\" /></a>\n  <img src=\"https://img.shields.io/badge/.NET-10-512BD4\" alt=\".NET 10\" />\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4\" alt=\"Windows 10 | 11\" "
     }
   ]
 }
