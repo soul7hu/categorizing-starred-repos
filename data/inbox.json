@@ -1205,6 +1205,24 @@
       "topics": [],
       "stars": 4,
       "readme_snippet": "<p align=\"center\"><a href=\"README.md\">English</a> · <a href=\"README.fa.md\">فارسی</a></p>\n\n<p align=\"center\">\n  <img src=\"docs/images/logo.png\" width=\"160\" alt=\"Arshima logo\" />\n</p>\n<h1 align=\"center\">Arshima</h1>\n<p align=\"center\"><b>Turn a messy folder of movies and TV series into a beautiful, organized library with real poster folder icons.</b></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/QW-AI-Code/Arshima/releases/latest\"><img src=\"https://img.shields.io/github/v/release/QW-AI-Code/Arshima?label=release&color=4F8CFF\" alt=\"Release\" /></a>\n  <a href=\"https://github.com/QW-AI-Code/Arshima/releases\"><img src=\"https://img.shields.io/github/downloads/QW-AI-Code/Arshima/total?color=F5C451\" alt=\"Downloads\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-22C55E\" alt=\"MIT license\" /></a>\n  <img src=\"https://img.shields.io/badge/.NET-10-512BD4\" alt=\".NET 10\" />\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4\" alt=\"Windows 10 | 11\" "
+    },
+    {
+      "id": 1474360211,
+      "repo": "ayub-kokabi/segah",
+      "url": "https://github.com/ayub-kokabi/segah",
+      "description": "All three dates—Jalali, Hijri, and Gregorian—along with today's holidays and special occasions, right next to the Windows taskbar clock.",
+      "language": "C++",
+      "topics": [
+        "date",
+        "iran",
+        "native",
+        "persian-calendar",
+        "win32",
+        "windows-11",
+        "windows-api"
+      ],
+      "stars": 87,
+      "readme_snippet": "# Segah — سه‌گاه\n\nسه‌گاه نرم‌افزاری سبک برایِ ویندوز است که با رفتنِ ماوس رویِ تاریخ در تسکبار، تاریخِ خورشیدی و قمری و میلادی را برایِ روزِ جاری به همراهِ مناسبت‌هایِ آن رور نشان می‌دهد. همچنین اگر روزی تعطیلِ رسمی باشد اعلام می‌شود. داده‌ها از سایتِ time.ir گرفته می‌شود.\n\n<p align=\"center\">\n  <img src=\"demo.png\" alt=\"Segah Demo\">\n</p>\n\n## دانلود\n\nآخرین نسخه برنامه را می‌توانید از این صفحه دریافت کنید:  \n[دانلود سه‌گاه](https://github.com/ayub-kokabi/segah/releases/latest)  \n\nدر صورت تمایل می‌توانید برنامه را خودتان کامپایل کنید.\n\n### ⚠️ هشدار آنتی‌ویروس\n\nعلی‌رغم سلامت کد، برخی از آنتی‌ویروس‌ها از جمله Windows Defender ممکن است این برنامه را به‌عنوان بدافزار شناسایی کنند. مهم‌ترین دلیل این موضوع، نداشتن امضای دیجیتال است. متأسفانه به دلیل محدودیت پرداخت از داخل ایران و هزینه بالای تهیه گواهی، امکان امضای دیجیتال برنامه وجود ندارد.\n\nبنابراین، برای نصب و استفاده از برنامه ممکن است لازم باشد پیش از نصب، آنتی‌ویروس را غیرفعال کنید و پس از نصب، پوشه برنامه را در بخش `Exclusions` آنتی‌ویروس"
     }
   ]
 }
