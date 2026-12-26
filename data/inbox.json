@@ -1254,6 +1254,53 @@
       ],
       "stars": 887,
       "readme_snippet": "# CrispASR\n\n**One C++ binary, 151 backends — 71 of them TTS engines — plus multilingual text translation, zero Python dependencies.**\n\nCrispASR started as a fork of [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and extends that base into a **unified speech engine** called `crispasr`, backed by full ggml C++ runtimes for major open-weights ASR *and* TTS architectures. One build, one binary, one consistent CLI — pick the backend at the command line or let CrispASR auto-detect it from your GGUF file. See [Text-to-Speech](#text-to-speech-models) for the TTS side.\n\n```console\n$ crispasr -m ggml-base.en.bin          -f samples/jfk.wav                    # OpenAI Whisper\n$ crispasr -m parakeet-tdt-0.6b.gguf    -f samples/jfk.wav                    # NVIDIA Parakeet\n$ crispasr -m canary-1b-v2.gguf         -f samples/jfk.wav                    # NVIDIA Canary\n$ crispasr -m voxtral-mini-3b-2507.gguf -f samples/jfk.wav                    # Mistral Voxtral\n$ crispasr --backend qwen3 -m au"
+    },
+    {
+      "id": 1422007849,
+      "repo": "25Dark25/ObsLite",
+      "url": "https://github.com/25Dark25/ObsLite",
+      "description": "Tinycorder: lightweight screen recorder for Windows and Linux. Hardware H.264 to MP4, desktop audio and mic, replay buffer, global hotkeys. Free and open source.",
+      "language": "Rust",
+      "topics": [
+        "flatpak",
+        "lightweight",
+        "linux",
+        "low-end-pc",
+        "mp4",
+        "quicksync",
+        "replay-buffer",
+        "rust",
+        "screen-capture",
+        "screen-recorder",
+        "screen-recording",
+        "tinycorder",
+        "video-recorder",
+        "wayland",
+        "windows"
+      ],
+      "stars": 815,
+      "readme_snippet": "# Tinycorder\n\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17716/badge)](https://www.bestpractices.dev/projects/17716)\n[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/25Dark25/ObsLite/badge)](https://scorecard.dev/viewer/?uri=github.com/25Dark25/ObsLite)\n\nLightweight screen recorder for Windows and Linux (macOS experimental): on Windows a single ~8 MB\n`.exe`, on Linux a ~4 MB Flatpak, with no bundled browser. It does one thing, record, and leaves out\nstreaming, scenes and plugins, which would need a much larger program.\n\nOn Windows, recording 1080p60 with audio takes about 200 MB of memory and 1.5 % of the CPU\n([how it was measured](#resource-use)).\n\n**Website and downloads: <https://25dark25.github.io/ObsLite/>** (in the same 11 languages as the\napp)\n\n<img src=\"docs/images/main-window.png\" alt=\"Tinycorder recording: the preview, the Sources, Audio Mixer and Controls docks, and the timer\" width=\"838\">\n\n<img src=\"docs/images/record.webp\""
+    },
+    {
+      "id": 1342876750,
+      "repo": "totec448-spec/chat-on-steroids",
+      "url": "https://github.com/totec448-spec/chat-on-steroids",
+      "description": "Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows.",
+      "language": "TypeScript",
+      "topics": [
+        "automation",
+        "chatgpt",
+        "chrome-extension",
+        "electron",
+        "linux",
+        "local-first",
+        "macos",
+        "mcp",
+        "multi-agent",
+        "windows"
+      ],
+      "stars": 5981,
+      "readme_snippet": "<p align=\"center\"><img src=\"docs/images/readme-hero.svg?v=2\" width=\"960\" alt=\"Turn ChatGPT into Codex-style local coding. Chat On Steroids: Your files. Your terminal. Your ChatGPT plan.\" /></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest/download/Chat-On-Steroids-Setup-x64.exe\"><img src=\"docs/images/download-windows.svg\" width=\"208\" height=\"56\" alt=\"Download for Windows x64\" /></a>&nbsp;\n  <a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest/download/Chat-On-Steroids-macOS-arm64.dmg\"><img src=\"docs/images/download-macos.svg\" width=\"208\" height=\"56\" alt=\"Download for macOS Apple silicon\" /></a>&nbsp;\n  <a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest/download/Chat-On-Steroids-Linux-x64.deb\"><img src=\"docs/images/download-linux.svg\" width=\"208\" height=\"56\" alt=\"Download for Linux x64\" /></a>\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest"
     }
   ]
 }
