@@ -1301,6 +1301,44 @@
       ],
       "stars": 5981,
       "readme_snippet": "<p align=\"center\"><img src=\"docs/images/readme-hero.svg?v=2\" width=\"960\" alt=\"Turn ChatGPT into Codex-style local coding. Chat On Steroids: Your files. Your terminal. Your ChatGPT plan.\" /></p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest/download/Chat-On-Steroids-Setup-x64.exe\"><img src=\"docs/images/download-windows.svg\" width=\"208\" height=\"56\" alt=\"Download for Windows x64\" /></a>&nbsp;\n  <a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest/download/Chat-On-Steroids-macOS-arm64.dmg\"><img src=\"docs/images/download-macos.svg\" width=\"208\" height=\"56\" alt=\"Download for macOS Apple silicon\" /></a>&nbsp;\n  <a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest/download/Chat-On-Steroids-Linux-x64.deb\"><img src=\"docs/images/download-linux.svg\" width=\"208\" height=\"56\" alt=\"Download for Linux x64\" /></a>\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/totec448-spec/chat-on-steroids/releases/latest"
+    },
+    {
+      "id": 1327486573,
+      "repo": "WhiteDNS/WhiteAesther",
+      "url": "https://github.com/WhiteDNS/WhiteAesther",
+      "description": "Cross-platform desktop client for the Aether connection core",
+      "language": "Rust",
+      "topics": [],
+      "stars": 436,
+      "readme_snippet": "# WhiteAesther\n\nCross-platform desktop control surface for the Aether connection core.\n\n## Aether credits and support\n\nThe [Aether connection core](https://github.com/CluvexStudio/Aether) was created by\n[CluvexStudio](https://github.com/CluvexStudio). Credit for the original core and its networking\nwork belongs to CluvexStudio and the Aether contributors. WhiteAesther provides the desktop\ninterface and integration around the [Aether 2.5.0](https://github.com/CluvexStudio/Aether/tree/v2.5.0).\n\nPlease visit [CluvexStudio's Telegram channel](https://t.me/CluvexStudio) for updates and information\non supporting the original developer's work. Thank you to CluvexStudio for developing Aether.\n\n## Working features\n\n- Starts, monitors and stops a real Aether process from the Tauri backend\n- Verifies the core executable and reports its exact version before connecting\n- Exposes MASQUE H2, MASQUE H3, WireGuard and WARP-in-WARP profile controls\n- Maps discovery, validation, fragmentation, reconnect,"
+    },
+    {
+      "id": 1415551131,
+      "repo": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "stars": 38821,
+      "readme_snippet": "<div align=\"center\">\n\n<img src=\"resources/logo.svg\" width=\"112\" height=\"112\" alt=\"Argus 标志\">\n\n# Argus\n\n**快速、现代、信息丰富的 Windows 任务管理器**\n\n<!-- languages:start · node scripts/lang-bar.mjs -->\n<p align=\"center\">\n  <a href=\"#argus\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-CN-active-dark.svg\"><img src=\"docs/images/languages/zh-CN-active-light.svg\" alt=\"简体中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.zh-TW.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-TW-inactive-dark.svg\"><img src=\"docs/images/languages/zh-TW-inactive-light.svg\" alt=\"繁體中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.en.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/en-inactive-dark.svg\"><img src=\"docs/images/languages/en-inactive-light.svg\" alt=\"English\" height=\"32\"></picture></a>\n  <a href=\"readme/README.es.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/i"
+    },
+    {
+      "id": 1304473868,
+      "repo": "ali2000hos/persian-writing",
+      "url": "https://github.com/ali2000hos/persian-writing",
+      "description": "Professional Persian (Farsi) writing & RTL documents skill for any AI — نگارش فارسی حرفه‌ای برای هوش مصنوعی",
+      "language": "Python",
+      "topics": [],
+      "stars": 547,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/banner.png\" alt=\"persian-writing — فارسی، به زبان خودمان\" width=\"100%\">\n</p>\n\n# persian-writing\n\n**نگارش فارسی حرفه‌ای برای هوش مصنوعی — Professional Persian (Farsi) writing & RTL documents for any AI**\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)\n[![Claude Skill](https://img.shields.io/badge/Claude-Skill-cc785c)](https://claude.ai)\n[![Works with any agent](https://img.shields.io/badge/agents-any-blue)](AGENTS.md)\n[![Fonts: Vazirmatn + Lalezar](https://img.shields.io/badge/fonts-Vazirmatn%20%2B%20Lalezar-8A2BE2)](references/fonts.md)\n\nAI output in Persian has two chronic failures: prose that screams «متن هوش\nمصنوعی» (می‌باشد، لازم به ذکر است، rule-of-three triads, em dashes) and\ndocuments that betray the text (left-aligned \"RTL\", broken نیم‌فاصله, Arabic\nي/ك, orphan headings, DejaVu fallback glyphs). This skill fixes both, in one\npackage, for any AI that can read Markdown.\n\n## What it does\n\n| Layer | Coverage |\n|---"
     }
   ]
 }
