@@ -1339,6 +1339,26 @@
       "topics": [],
       "stars": 547,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"docs/banner.png\" alt=\"persian-writing — فارسی، به زبان خودمان\" width=\"100%\">\n</p>\n\n# persian-writing\n\n**نگارش فارسی حرفه‌ای برای هوش مصنوعی — Professional Persian (Farsi) writing & RTL documents for any AI**\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)\n[![Claude Skill](https://img.shields.io/badge/Claude-Skill-cc785c)](https://claude.ai)\n[![Works with any agent](https://img.shields.io/badge/agents-any-blue)](AGENTS.md)\n[![Fonts: Vazirmatn + Lalezar](https://img.shields.io/badge/fonts-Vazirmatn%20%2B%20Lalezar-8A2BE2)](references/fonts.md)\n\nAI output in Persian has two chronic failures: prose that screams «متن هوش\nمصنوعی» (می‌باشد، لازم به ذکر است، rule-of-three triads, em dashes) and\ndocuments that betray the text (left-aligned \"RTL\", broken نیم‌فاصله, Arabic\nي/ك, orphan headings, DejaVu fallback glyphs). This skill fixes both, in one\npackage, for any AI that can read Markdown.\n\n## What it does\n\n| Layer | Coverage |\n|---"
+    },
+    {
+      "id": 1467880545,
+      "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+      "language": "Rust",
+      "topics": [
+        "dearrow",
+        "desktop-app",
+        "gpui",
+        "mpv",
+        "rust",
+        "sponsorblock",
+        "windows",
+        "youtube",
+        "youtube-client"
+      ],
+      "stars": 3279,
+      "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/logo.png\" alt=\"Stream Tube\" width=\"120\">\n</p>\n\n<h1 align=\"center\">Stream Tube</h1>\n\n<p align=\"center\">\n  A native YouTube client for Windows, Linux, and Android.<br>\n  No browser, no ads, no tracking. SponsorBlock, DeArrow and Return YouTube Dislike built in.\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Android-0078D6\" alt=\"Windows, Linux, and Android\">\n  <img src=\"https://img.shields.io/github/v/release/Avaneesh-Inamdar/Stream-Tube-Desktop?include_prereleases&sort=semver&label=release\" alt=\"Latest release\">\n  <a href=\"https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases\"><img src=\"https://img.shields.io/github/downloads/Avaneesh-Inamdar/Stream-Tube-Desktop/total?label=downloads&color=FF0033&cacheSeconds=3600\" alt=\"Total downloads\"></a>\n  <img src=\"https://img.shields.io/badge/built%20with-Rust%20%26%20Kotlin-B7410E\" alt=\"Rust and Kotlin\">\n  <img src=\"https://img.shields.io/bad"
     }
   ]
 }
