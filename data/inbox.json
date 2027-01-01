@@ -1380,6 +1380,32 @@
       ],
       "stars": 3817,
       "readme_snippet": "<p align=\"center\">\n  <img src=\"assets/banner.svg\" alt=\"Tinydroid: an entire Android emulator in 50 MB of RAM\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-free%20for%20personal%20use-2747FF\" alt=\"License: free for personal use\"></a>\n  <img src=\"https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20Linux%20%C2%B7%20browser-2747FF\" alt=\"Runs on Windows, Linux and in the browser\">\n  <img src=\"https://img.shields.io/badge/Android-11%20(API%2030)-2747FF\" alt=\"Android 11, API 30\">\n</p>\n\n> [!WARNING]\n> Tinydroid is not affiliated with any token, coin or crypto community. If anyone uses the name Tinydroid for one, it is not us. That includes the token on Solana.\n\n**The same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.**\n\nTinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK i"
+    },
+    {
+      "id": 1459827213,
+      "repo": "alirezach/glossary-of-design",
+      "url": "https://github.com/alirezach/glossary-of-design",
+      "description": "واژه‌نامهٔ طراحی با هوش مصنوعی · Persian-first visual directory of 531 styles + 247 design terms for AI image & video prompts",
+      "language": "HTML",
+      "topics": [
+        "ai-art",
+        "ai-prompts",
+        "art-styles",
+        "camera-movement",
+        "design-styles",
+        "farsi",
+        "glossary",
+        "graphic-design",
+        "image-generation",
+        "iranian-art",
+        "midjourney",
+        "persian",
+        "prompt-engineering",
+        "typography",
+        "video-generation"
+      ],
+      "stars": 14,
+      "readme_snippet": "# واژه‌نامهٔ طراحی با هوش مصنوعی · Glossary of Design\n\nدایرکتوری فارسی و جمعی **۵۳۱ سبک تصویری** برای نوشتن پرامپت تصویر و ویدئو با هوش مصنوعی: جنبش‌های هنری، پوستر، تایپوگرافی، گرافیک و رابط، عکاسی، نور، رنگ، ماده، نما و حرکت دوربین، انیمیشن، و سنت‌های تصویری ایرانی (نگارگری، خوشنویسی، کاشی، فرش، پوستر تهران).\n\nهر سبک = یک تصویر نمونه + نام فارسی + کلیدواژهٔ انگلیسی قابل کپی (+ پرامپت نمونه برای پوستر، تایپوگرافی و ویدئو).\n\n- سایت: `https://alirezach.github.io/glossary-of-design/`\n- داده: `data/styles.json` · دسته‌بندی: `data/taxonomy.json` (خانواده، فرم، نیاز)\n- تصویرها: `images/styles/*.webp` (ساخته‌شده با GPT Image، سند تاریخی سبک نیستند) و `images/diagrams/*.svg` (نمودار متحرک حرکت دوربین)\n\n## مشارکت\nIssue با عنوان «پیشنهاد سبک» باز کنید یا `data/styles.json` را ویرایش کنید. هر مدخل: `id, name_fa, name_en, keyword, family, form[], needs[], image` و در صورت نیاز `prompt`. نام هنرمند زنده را کلیدواژه نکنید. تصویر باید ساختهٔ خودتان یا با مجوز آزاد باشد.\n\n## مجوز\nمحتوا: CC BY-SA 4.0 "
     }
   ]
 }
